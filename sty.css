@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Header bar */
+header {
+  background-color: #007bff; /* Blue */
+  color: white;
+  padding: 20px;
+}
+
+/* Input and button styles */
+input, button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 220px;
+  font-size: 16px;
+}
+
+/* General button style */
+button,
+.course-card .view-btn,
+.back-btn {
+  background-color: #007bff; /* Blue */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Hover for all except back button */
+button:hover,
+.course-card .view-btn:hover {
+  background-color: #0056b3; /* Darker blue */
+}
+
+/* Back button (no hover effect) */
+.back-btn:hover {
+  background-color: #007bff; /* Fixed blue */
+}
+
+/* Error message styling */
+#error-msg {
+  color: red;
+  display: none;
+}
+
+/* Course section layout */
+.course-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.course-card {
+  background-color: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.course-card h3 {
+  margin-bottom: 10px;
+}
+
+.course-card p {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 10px;
+  font-size: 14px;
+}
